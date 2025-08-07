@@ -1,0 +1,7 @@
+Employee Performance and Attrition Analysis is a data-driven project aimed at analyzing employee information to understand performance trends and attrition patterns. Using a real-world dataset containing attributes such as age, department, salary, performance score, and attrition status, the project applies concepts from statistics, machine learning, and deep learning to generate insights and predictions.
+
+The analysis involves data cleaning, feature encoding, and scaling, followed by exploratory data analysis using visualizations such as line plots, bar charts, and scatter plots. A regression model is built using Linear Regression and deep neural networks to predict employee performance. Additionally, classification models including Logistic Regression, Random Forest, and a neural network are used to predict whether an employee is likely to leave the company.
+
+Model performance is evaluated using metrics like R² score and Mean Squared Error for regression, and accuracy, precision, recall, F1-score, and confusion matrix for classification. Key insights are derived, highlighting critical factors contributing to attrition and performance, such as salary, tenure, and department. Based on these findings, actionable recommendations are suggested, including department-specific engagement strategies and retention plans.
+
+Overall, the project combines data science techniques with practical HR insights to support better decision-making in employee management.
